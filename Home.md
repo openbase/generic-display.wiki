@@ -1,4 +1,4 @@
-# Welcome to the GenericDisplay Wiki
+# Welcome to the Generic Display Wiki
 
 ## Maven Artifact
 
