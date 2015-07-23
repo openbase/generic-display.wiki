@@ -8,6 +8,31 @@
 <version>0.1.0-SNAPSHOT</version>
 ```
 
+## How to install
+
+Download source from github
+
+`git clone https://github.com/DivineThreepwood/generic-display.git`
+
+and build the source
+
+`install via mvn`
+
+`mvn clean install`
+
 ## How to start the server
 
+Start the server by executing
+`./target/appassembler/bin/display-server`
+
 ## How to remote control the server
+```java
+DisplayRemote remote = new DisplayRemote();
+remote.init();
+remote.activate();
+```
+
+The example code can executed with the following command
+`./target/appassembler/bin/display-test`
+
+
