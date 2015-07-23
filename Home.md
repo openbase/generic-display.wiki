@@ -8,8 +8,6 @@
 <version>0.1.0-SNAPSHOT</version>
 ```
 
-## How TO
+## How to start the server
 
-### Start the server
-
-### Use the remote
+## How to remote control the server
