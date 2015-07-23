@@ -5,6 +5,7 @@
 ```xml
 <groupId>de.dc</groupId>
 <artifactId>generic-display</artifactId>
-<version>0.1.0-SNAPSHOT</version>```
+<version>0.1.0-SNAPSHOT</version>
+```
 
 ## Example Code
