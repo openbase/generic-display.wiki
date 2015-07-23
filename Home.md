@@ -36,7 +36,6 @@ Start the server by executing
 
 // Display text example
         remote.showText("Hello World");
-        Thread.sleep(DELAY);
 ```
 For a more detail java example have a look at the [DisplayRemoteExample](https://github.com/DivineThreepwood/generic-display/tree/master/src/main/java/de/dc/display/DisplayRemoteExample.java) class.
 
