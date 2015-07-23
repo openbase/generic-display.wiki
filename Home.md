@@ -38,7 +38,8 @@ Start the server by executing
         remote.showText("Hello World");
         Thread.sleep(DELAY);
 ```
-For a more detail java example have a look at the [DisplayRemoteExample](./src/main/java/de/dc/display/DisplayRemoteExample.java) class.
+For a more detail java example have a look at the [DisplayRemoteExample](generic-display/tree/master/src/main/java/de/dc/display/DisplayRemoteExample.java) class.
+
 
 The example code can executed with the following command
 ```
