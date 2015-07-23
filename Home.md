@@ -6,4 +6,9 @@
 <artifactId>generic-display</artifactId>
 <version>0.1.0-SNAPSHOT</version>```
 
+```javascript
+var s = "JavaScript syntax highlighting";
+alert(s);
+```
+
 ## Example Code
