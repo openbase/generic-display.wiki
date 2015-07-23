@@ -14,16 +14,18 @@ Download source from github
 
 `git clone https://github.com/DivineThreepwood/generic-display.git`
 
-and build the source
+and build the source via maven
 
-`install via mvn`
-
-`mvn clean install`
+```
+mvn clean install
+```
 
 ## How to start the server
 
 Start the server by executing
-`./target/appassembler/bin/display-server`
+```
+./target/appassembler/bin/display-server
+```
 
 ## How to remote control the server
 ```java
@@ -33,12 +35,14 @@ Start the server by executing
         remote.activate();
 
 // Display text example
-        remote.showText("Text");
+        remote.showText("Hello World");
         Thread.sleep(DELAY);
 ```
-a more detail java example is given by the [DisplayRemoteExample](../generic-display/src/main/java/de/dc/display/DisplayRemoteExample.java) class.
+For a more detail java example have a look at the [DisplayRemoteExample](src/main/java/de/dc/display/DisplayRemoteExample.java) class.
 
 The example code can executed with the following command
-`./target/appassembler/bin/display-test`
+```
+./target/appassembler/bin/display-test
+```
 
 
