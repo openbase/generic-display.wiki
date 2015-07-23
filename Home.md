@@ -1,4 +1,4 @@
-# Welcome to the generic-display wiki!
+# Welcome to the generic-display Wiki
 
 ## Maven Artifact
 
@@ -27,10 +27,16 @@ Start the server by executing
 
 ## How to remote control the server
 ```java
-DisplayRemote remote = new DisplayRemote();
-remote.init();
-remote.activate();
+// Init remote instance
+        DisplayRemote remote = new DisplayRemote();
+        remote.init();
+        remote.activate();
+
+// Display text example
+        remote.showText("Text");
+        Thread.sleep(DELAY);
 ```
+a more detail java example is given by the [DisplayRemoteExample](../generic-display/src/main/java/de/dc/display/DisplayRemoteExample.java) class.
 
 The example code can executed with the following command
 `./target/appassembler/bin/display-test`
