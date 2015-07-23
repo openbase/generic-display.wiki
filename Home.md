@@ -20,9 +20,9 @@ and build the source via maven
 mvn clean install
 ```
 
-## How to start the server
+## How to start the server 
 
-Start the server by executing
+Start the server and open the view by executing
 ```
 ./target/appassembler/bin/display-server
 ```
