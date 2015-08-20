@@ -1,11 +1,23 @@
 # Welcome to the Generic Display Wiki
 
-## Maven Artifact
+## Maven 
+
+### Artifact
 
 ```xml
 <groupId>de.dc</groupId>
 <artifactId>generic-display</artifactId>
 <version>0.1.0-SNAPSHOT</version>
+```
+
+### Repository
+```xml
+<repositories>
+    <repository>
+        <id>bone</id>
+        <url>http://bone.no-ip.biz:53538/nexus/content/repositories/releases/</url>
+    </repository>
+</repositories>
 ```
 
 ## How to install
