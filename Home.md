@@ -24,7 +24,7 @@
 
 Download source from github
 
-`git clone https://github.com/DivineThreepwood/generic-display.git`
+`git clone https://github.com/divinecooperation/generic-display.git`
 
 and build the source via maven
 
