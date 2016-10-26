@@ -1,16 +1,15 @@
-# Welcome to the Generic Display Wiki
+## Generic Display Wiki
+[![Build Status](https://travis-ci.org/openbase/generic-display.svg?branch=master)](https://travis-ci.org/openbase/generic-display?branch=master)
+[![Build Status](https://travis-ci.org/openbase/generic-display.svg?branch=latest-stable)](https://travis-ci.org/openbase/generic-display?branch=latest-stable)
 
-
-## Maven 
-
-### Artifact
-
+### Maven Artifact
 ```xml
-<groupId>org.dc</groupId>
-<artifactId>generic-display</artifactId>
-<version>[0.3,0.4-SNAPSHOT)</version>
+<dependency>
+    <groupId>org.openbase</groupId>
+    <artifactId>generic-display</artifactId>
+    <version>[0.3,0.4-SNAPSHOT)</version>
+</dependency>
 ```
-
 ## How to install
 
 Download source from github
