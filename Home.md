@@ -1,5 +1,6 @@
 # Welcome to the Generic Display Wiki
 
+
 ## Maven 
 
 ### Artifact
@@ -7,24 +8,14 @@
 ```xml
 <groupId>org.dc</groupId>
 <artifactId>generic-display</artifactId>
-<version>0.1.0-SNAPSHOT</version>
-```
-
-### Repository
-```xml
-<repositories>
-    <repository>
-        <id>bone</id>
-        <url>http://bone.no-ip.biz:53538/nexus/content/repositories/releases/</url>
-    </repository>
-</repositories>
+<version>[0.3,0.4-SNAPSHOT)</version>
 ```
 
 ## How to install
 
 Download source from github
 
-`git clone https://github.com/divinecooperation/generic-display.git`
+`git clone https://github.com/openbase/generic-display.git`
 
 and build the source via maven
 
@@ -45,11 +36,12 @@ Start the server and open the view by executing
         DisplayRemote remote = new DisplayRemote();
         remote.init();
         remote.activate();
+        remote.waitForData();
 
 // Display text example
         remote.showText("Hello World");
 ```
-For a more detail java example have a look at the [DisplayRemoteExample](https://github.com/divinecooperation/generic-display/tree/master/src/main/java/org/dc/display/DisplayRemoteExample.java) class.
+For a more detail java example have a look at the [DisplayRemoteExample](https://github.com/openbase/generic-display/tree/master/src/main/java/org/openbase/display/DisplayRemoteExample.java) class.
 
 
 The example code can executed with the following command
