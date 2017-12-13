@@ -7,7 +7,7 @@
 <dependency>
     <groupId>org.openbase</groupId>
     <artifactId>generic-display</artifactId>
-    <version>[0.6,0.7-SNAPSHOT)</version>
+    <version>[0.6,0.7-alpha)</version>
 </dependency>
 ```
 ## How to install
